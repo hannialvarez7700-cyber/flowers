@@ -1,0 +1,54 @@
+body{
+    background: linear-gradient(
+        135deg,
+        #ffd6e7,
+        #ffe6f2
+    );
+
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Arial, sans-serif;
+}
+
+.carta{
+    background: white;
+    padding: 40px;
+    border-radius: 25px;
+    text-align: center;
+    width: 500px;
+
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+}
+
+h1{
+    color: #d63384;
+}
+
+p{
+    font-size: 18px;
+}
+
+button{
+    background: #ff8fc3;
+    color: white;
+
+    border: none;
+    padding: 15px 25px;
+
+    border-radius: 15px;
+    font-size: 16px;
+
+    cursor: pointer;
+}
+
+button:hover{
+    transform: scale(1.05);
+}
+
+.flores{
+    margin-top: 20px;
+    font-size: 25px;
+}
